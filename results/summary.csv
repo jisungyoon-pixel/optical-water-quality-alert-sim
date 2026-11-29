@@ -1,0 +1,5 @@
+item,value
+ntu_rmse,0.204
+anomaly_hour,12.33
+early_warning_hour,15.97
+emergency_hour,17.03
